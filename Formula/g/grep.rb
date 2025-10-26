@@ -11,6 +11,8 @@ class Grep < Formula
     sha256 cellar: :any,                 arm64_sequoia: "cb3715e0ab1d3d667c577b6823d444ade6ea5ca2f6bf82a30daf072bdb8f0f3a"
     sha256 cellar: :any,                 arm64_sonoma:  "195169d334c119c284407191a0a3b55b008d16ba59c4046391b7f5c4b747b2ed"
     sha256 cellar: :any,                 arm64_ventura: "3bca0cd49cefeac06e5656a349069e8435fd07e3f3c97f04c1351d48bbc44e4d"
+    sha256 cellar: :any,                 tahoe:         "0000000000000000000000000000000000000000000000000000000000000000"
+    sha256 cellar: :any,                 sequoia:       "0000000000000000000000000000000000000000000000000000000000000000"
     sha256 cellar: :any,                 sonoma:        "742da3d1e04f240f7dc0de96eb1a9d309a36e238af851adc1623d1482c1f6699"
     sha256 cellar: :any,                 ventura:       "92d27595ccca0054a7995282b20d004dfa41e8f11a28cfac18f9f4b80e26ec9e"
     sha256 cellar: :any_skip_relocation, arm64_linux:   "3c15cf4f4a7a9f24466a59e6b0deb5cc785015adac16f87777ac346a333f0c8c"
