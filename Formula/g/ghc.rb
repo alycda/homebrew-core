@@ -28,7 +28,7 @@ class Ghc < Formula
 
   depends_on "autoconf" => :build
   depends_on "automake" => :build
-  depends_on "python@3.13" => :build
+  depends_on "python@3.14" => :build
   depends_on "sphinx-doc" => :build
   depends_on "xz" => :build
   depends_on "gmp"
@@ -42,20 +42,10 @@ class Ghc < Formula
     depends_on "gnu-sed" => :build
   end
 
+  # Use newer ld to avoid build failures from "relocation truncated to fit: R_AARCH64_JUMP26 against symbol ..."
   on_linux do
     on_arm do
-      depends_on "gcc" => :build if DevelopmentTools.gcc_version("gcc") < 12
-
-      fails_with :gcc do
-        version "11"
-        cause <<~CAUSE
-          _build/stage1/compiler/build/GHC.p_dyn_o:(.text..LsO3B_info+0x198):
-          relocation truncated to fit: R_AARCH64_JUMP26 against symbol
-          `ghczm9zi12zi2zminplace_GHCziUtilsziPanic_showGhcException_info'
-          defined in .text.ghczm9zi12zi2zminplace_GHCziUtilsziPanic_showGhcException_info
-          section in _build/stage1/compiler/build/GHC/Utils/Panic.p_dyn_o
-        CAUSE
-      end
+      depends_on "binutils" => :build
     end
   end
 
@@ -117,7 +107,7 @@ class Ghc < Formula
     ENV["CC"] = ENV["ac_cv_path_CC"] = OS.linux? ? "cc" : ENV.cc
     ENV["CXX"] = ENV["ac_cv_path_CXX"] = OS.linux? ? "c++" : ENV.cxx
     ENV["LD"] = ENV["MergeObjsCmd"] = "ld"
-    ENV["PYTHON"] = which("python3.13")
+    ENV["PYTHON"] = which("python3.14")
 
     # Workaround for https://gitlab.haskell.org/ghc/ghc/-/issues/26166
     if DevelopmentTools.ld64_version == "1221.4"
