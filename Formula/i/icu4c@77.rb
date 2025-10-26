@@ -24,6 +24,8 @@ class Icu4cAT77 < Formula
     sha256 cellar: :any,                 arm64_sequoia: "19f6b5fef0cdf1dfc7f136ca103348ec8530ffdf8012273f6ee4a6159cdfaf75"
     sha256 cellar: :any,                 arm64_sonoma:  "f2b3a9d78e046b3b1ca1f06227272c0ea25490bd8efa4c98a33ffdcc734452ff"
     sha256 cellar: :any,                 arm64_ventura: "425a38eb7a7a1bb54dd25ac58194ef89d79caf1777a01fb244ed37487c1f7d80"
+    sha256 cellar: :any,                 tahoe:         "0000000000000000000000000000000000000000000000000000000000000000"
+    sha256 cellar: :any,                 sequoia:       "0000000000000000000000000000000000000000000000000000000000000000"
     sha256 cellar: :any,                 sonoma:        "54d609febedd08e8a4a825435d85f6d4db045f586523edb8965434e8e9c93fa6"
     sha256 cellar: :any,                 ventura:       "6f04d1757707495212ff68722bab629766329874ef7d0531e756903dff5022cb"
     sha256 cellar: :any_skip_relocation, arm64_linux:   "6d633e676a17c418e7e1e6e58d41a7c61856f06cf198a3efa97e4a5489ab0196"
